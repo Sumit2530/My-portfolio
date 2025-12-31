@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing:border-box;
+        }
+
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f4f4f4;
+        }
+
+        .card{
+            width: 300px;
+            padding: 20px;
+            background: #b0b0b1;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            line-height:40px;
+            width: 450px;
+            height: 400px;
+
+        }
+        
+        .card img{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+
+        .profile-btn{
+            height: 2rem;
+            width: 10rem;
+            text-align: center;
+            background-color: #5f9ea0;
+            color: #f4f4f4;
+            box-shadow: 5px;
+        }
+
+        .profile-btn:hover{
+            background-color: #f4f4f4;
+            color: #000;
+        }
+
+        .my-details:hover{
+            color: #f5f5f5;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="./image/img-men.jpg" alt="myimage">
+        <h2 class="my-details">SUMIT PRASHANT</h2>
+        <h3 class="my-details">Frontend Developer</h3>
+        <p class="my-details">I am professional Frontent Developer with rich experience.</p>
+        <button class="profile-btn">View Profile</button>
+    </div>
+
+    <script>
+
+        document.querySelector(".profile-btn").addEventListener("click", function(){
+            window.location.href="profile.html";
+        })
+    </script>
+</body>
+</html>

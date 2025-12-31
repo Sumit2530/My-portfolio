@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My-Profile</title>
+    <style>
+       *{
+        margin: 0;
+        padding: 0;
+       }
+
+       .resume{
+        border: 2px solid #000;
+        padding: 20px;
+        line-height: 5vh;
+        background-color:#b0b0b1;
+       }
+
+       #name{
+        text-align: center;
+        color: #120333;
+       }
+
+       .my-pic{
+        width: 100px;
+        height: 100px;
+        border: 1px solid #000;
+        border-radius: 50%;
+       }
+
+       .contact-info{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 100px;
+        margin: 30px;
+
+       }
+
+       .headlines{
+        padding: 5px;
+       }
+
+       .dics{
+        padding: 10px;
+       }
+      
+       .footer-info{
+        display: grid;
+        grid-template-columns: 1fr auto;
+        margin-top: 20px;
+       }
+
+       #place{
+        grid-column: 1;
+       }
+
+       .foot-right{
+        text-align: right;
+        grid-column: 2;
+        padding: 5px;
+       }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <header>
+            <a href="./index.html">Back</a>
+            <h1 id="name">SUMIT PRASHANT</h1>
+            <img class="my-pic" src="./image/img-men.jpg" alt="My image">
+            <div class="contact-info">
+                <h3 id="contact">Mobile: 8700252496</h3>
+                <h3 id="mail">Email id: prashantsumit3@gmail.com</h3>
+                <h3 id="location">Location: Greater Noida West</h3>
+            </div>
+        </header><hr>
+        
+        <main class="main">
+            <section>
+                <h2 class="headlines">Objective:</h2>
+                <p class="dics">Motivated and detail-oriented Web Developer seeking an entry-level / junior frontend role where I can apply my skills in HTML, CSS, JavaScript, and modern UI development to build responsive, user-friendly web applications while continuously learning and growing in the field.</p>
+            </section><hr>
+            
+            <section>
+                <h2 class="headlines">Summary:</h2>
+                <ul class="dics">
+                    <li>MCA graduate with First Division from Amity University.</li>
+                    <li>Strong foundation in frontend web technologies.</li>
+                    <li>Passionate about building clean, responsive, and user-friendly interfaces.</li>
+                    <li>Actively practicing real-world projects to strengthen practical skills.</li>
+                    <li>Self-motivated learner with a problem-solving mindset.</li>
+                </ul>
+            </section><hr>
+            
+            <section>
+                <h2 class="headlines">Technical Skills:</h2>
+                <ul class="dics">
+                    <li><b>Frontend:</b>HTML5, CSS3, JavaScript (ES6)</li>
+                    <li><b>Styling:</b>Flexbox, Responsive Design, Basic Tailwind CSS</li>
+                    <li><b>Frameworks / Libraries:</b>Basic React</li>
+                    <li><b>Tools:</b>VS Code, Git, GitHub, Chrome DevTools</li>
+                    <li><b>Other:</b>Basic DOM Manipulation, Form Validation</li>
+                </ul>
+            </section><hr>
+            
+            <section>
+                <h2 class="headlines">Experience:</h2>
+                <h4>Fresher / Entry-Level Web Developer</h4>
+                <ul class="dics">
+                    <li>Built multiple mini-projects to practice frontend development concepts.</li>
+                    <li>Implemented responsive layouts using HTML and CSS.</li>
+                    <li>Practiced JavaScript for DOM manipulation, events, and validations.</li>
+                    <li>Continuously improving skills through daily practice and learning.</li>
+                </ul>
+            </section><hr>
+            
+            <section>
+                <h2 class="headlines">Academics:</h2>
+                <h4>Master of Computer Applications (MCA, 2023-2025)</h4>
+                <p class="dics">Amity University <span>First Division</span> </p>
+            </section><hr>
+
+            <section>
+                <h2 class="headlines">Certifications:</h2>
+                <ul class="dics">
+                    <li>Frontend Web Development (Self-learning / Online Platforms)</li>
+                    <li>HTML, CSS & JavaScript Fundamentals (Practice-based)</li>
+                </ul>
+            </section><hr>
+
+            <section>
+                <h2 class="headlines">Projects:</h2>
+                <ol>
+                    <li class="dics"><b>Login Page UI</b>
+                        <ul>
+                            <li>Designed a responsive login form using HTML and CSS.</li>
+                            <li>Added basic input validation using JavaScript.</li>
+                        </ul>
+                    </li>
+
+                    <li class="dics"><b>To-Do List Application</b>
+                        <ul>
+                            <li>Created a task management app using JavaScript.</li>
+                            <li>Features include add, delete, and mark tasks as completed.</li>
+                        </ul>
+                    </li>
+
+                    <li class="dics"><b>Calculator</b>
+                        <ul>
+                            <li>Developed a simple calculator using HTML, CSS, and JavaScript.</li>
+                            <li>Implemented basic arithmetic operations.</li>
+                        </ul>
+                    </li>
+
+                    <li class="dics"><b>Profile Card UI</b>
+                        <ul>
+                         <li>Built a clean profile card layout using Flexbox.</li>
+                            <li>Applied hover effects and responsive design principles.</li>
+                        </ul>
+                    </li>
+
+                </ol>
+            </section><hr>
+        </main>
+        
+        <footer>
+            <section>
+                <h2 class="headlines">Declaration:</h2>
+                <p class="dics">I hereby declare that the information provided above is true and correct to the best of my knowledge and belief.</p>
+            </section>
+            
+            <div class="footer-info">
+                <p id="place">Place:_______</p>
+                <p class="foot-right" id="sign">Signature: Sumit Prashant</p>
+                <p class="foot-right" id="date">Date:___/___/_____</p>   
+            </div>
+            
+        </footer>
+    </div>
+    
+</body>
+</html>
